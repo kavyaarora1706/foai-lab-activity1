@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Playground</title>
+    <!-- SEO meta tags -->
+    <meta name="description" content="A beautiful and functional Public API Playground integrating multiple open APIs.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="hero">
+            <h1>Public API Playground</h1>
+            <p>Explore random data from four different public APIs below.</p>
+        </header>
+        
+        <main class="grid-container">
+            <!-- Dog Card -->
+            <section class="api-card" id="dog-card">
+                <div class="card-header">
+                    <h2>🐶 Dog Finder</h2>
+                </div>
+                <div class="card-content" id="dog-content">
+                    <div class="placeholder">Click the button to fetch a dog!</div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-dog">Get Dog</button>
+                    <button class="btn btn-secondary hidden" id="btn-copy-dog">Copy URL</button>
+                </div>
+            </section>
+
+            <!-- Joke Card -->
+            <section class="api-card" id="joke-card">
+                <div class="card-header">
+                    <h2>😂 Joke Generator</h2>
+                </div>
+                <div class="card-content" id="joke-content">
+                    <div class="placeholder">Need a laugh?</div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-joke">Get Joke</button>
+                </div>
+            </section>
+
+            <!-- User Card -->
+            <section class="api-card" id="user-card">
+                <div class="card-header">
+                    <h2>👤 Random User</h2>
+                </div>
+                <div class="card-content" id="user-content">
+                    <div class="placeholder">Generate a random identity.</div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-user">Get User</button>
+                </div>
+            </section>
+
+            <!-- JSONPlaceholder Card -->
+            <section class="api-card" id="post-card">
+                <div class="card-header">
+                    <h2>📝 Random Post</h2>
+                    <p class="subtitle">JSONPlaceholder</p>
+                </div>
+                <div class="card-content" id="post-content">
+                    <div class="placeholder">Fetch a random post.</div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-post">Get Post</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- JS script -->
+    <script src="script.js"></script>
+</body>
+</html>
